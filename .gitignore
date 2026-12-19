@@ -1,0 +1,13 @@
+# Large data file, distributed separately
+data/papers.parquet
+*.parquet
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
