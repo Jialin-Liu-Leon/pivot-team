@@ -40,17 +40,17 @@ Every sample in `01_analysis.ipynb` is a filter of this table.
 
 | Figure | CSV files in `results/` |
 |---|---|
-| Fig 1 | `fig1_kde`, `fig1_summary`, `fig1_team_sizes` |
+| Fig 1 | `fig1_kde`, `fig1_summary` |
 | Fig 2 | `fig2a_deciles`, `fig2b_heatmap`, `fig2c_stepwise` |
 | Fig 3 | `fig3a_position_by_size`, `fig3b_regressions`, `fig3c_gap_groups` |
-| Fig 4 | `fig4a_pivot_by_freshness`, `fig4a_spearman`, `fig4b_c5n_by_new`, `fig4c_interactions` |
+| Fig 4 | `fig4a_pivot_by_freshness`, `fig4b_c5n_by_new`, `fig4c_interactions` |
 | Fig 5 | `fig5_groups`, `fig5a_kde`, `fig5b_deciles`, `fig5c_joint` |
 | S1 min / max pivot coefficients by field | `s1_by_field` |
 | S2 2-year and 10-year citation windows (10-year: papers published in or before 2015) | `s2_c2_{a,b,c}`, `s2_c10_{a,b,c}` |
 | S3 hit papers (top 1% / 5% / 10%) | `s3_top1_{a,b,c}`, `s3_top5_{a,b,c}`, `s3_top10_{a,b,c}` |
 | S4 pivot from all prior papers | `s4_{a,b,c}` |
-| S5 Figs 2–5 with missing author pivots filled by the year × subfield mean (papers with at least one author with a pivot; two for the Fig 2 block) | `s5_summary`; `s5_fig2…`, `s5_fig3…`, `s5_fig4…`, `s5_fig5…` (same panel files as Figs 2–5, prefixed `s5_`) |
-| S6 Figs 2–5 using only the authors with a pivot | `s6_summary`; `s6_fig2…`, `s6_fig3…`, `s6_fig4…`, `s6_fig5…` |
+| S5 Figs 2–5 with missing author pivots filled by the year × subfield mean (papers with at least one author with a pivot; two for the Fig 2 block) | `s5_fig2…`, `s5_fig3…`, `s5_fig4…`, `s5_fig5…` (same panel files as Figs 2–5, prefixed `s5_`) |
+| S6 Figs 2–5 using only the authors with a pivot | `s6_fig2…`, `s6_fig3…`, `s6_fig4…`, `s6_fig5…` |
 | S7 reference-based pivot | `s7_{a,b,c}` |
-| S8 corresponding author in place of the last author (papers whose first author is a corresponding author excluded) | `s8_a`, `s8_b`, `s8_c`, `s8_coverage` |
-| S9 Fig 4 by team size | `s9a_pivot_by_freshness`, `s9b_c5n_by_new`, `s9c_interactions`, `s9_sizes` |
+| S8 corresponding author in place of the last author (papers whose first author is a corresponding author excluded) | `s8_a`, `s8_b`, `s8_c` |
+| S9 Fig 4 by team size | `s9a_pivot_by_freshness`, `s9b_c5n_by_new`, `s9c_interactions` |
