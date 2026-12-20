@@ -1,0 +1,8 @@
+# Python 3.13
+numpy>=2.1
+pandas>=2.2.3
+pyarrow>=18.0      # reads data/papers.parquet
+scipy>=1.14.1
+pyfixest==0.60.0
+matplotlib>=3.9.3
+jupyter
